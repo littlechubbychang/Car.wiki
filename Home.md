@@ -1,3 +1,1 @@
-Welcome to the - wiki!
-
-dsjfjasdkf
+鴨嘴獸泰式打拋豬
